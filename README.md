@@ -4,6 +4,7 @@ Valve and water supply simulation for the Girandurukotte and Rathkinda water sch
 
 - Switch a sluice valve off to see which consumers, pipes and area lose water.
 - Pipes by diameter, consumers by category, tees and end caps, and exports.
+- Buildings near the pipes, loaded from Overture Maps (OpenStreetMap, Google Open Buildings).
 - `index.html` is the whole system. It needs a user name and password.
 
 Consumer names, addresses, phone numbers, account numbers and meter numbers are not in this copy.
